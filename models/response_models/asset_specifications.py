@@ -1,7 +1,7 @@
 from typing import List, Optional, Any, Dict
 from pydantic import BaseModel
 
-class asset_specifications(BaseModel):
+class AssetSpecifications(BaseModel):
     name: str
     description: str
     uom: str

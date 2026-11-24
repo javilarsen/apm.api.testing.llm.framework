@@ -1,7 +1,7 @@
 import pytest
 import json
 from models.request_models import AssetTemplateRequest
-from models.response_models import AssetTemplateResponse
+from models.response_models import AssetTemplate
 
 @pytest.mark.api
 class TestAssetTemplateAPI:

@@ -4,9 +4,14 @@ import csv
 import os
 from services.asset_template_client import AssetTemplateClient
 
-@pytest.fixture
-def asset_client():
-    return AssetTemplateClient()
+@pytest.fixture(scope="session")
+def asset_client() -> AssetTemplateClient:
+    client = AssetTemplateClient()
+    try:
+        client.check_health()
+    except Exception as e:
+        raise pytest.UsageError("API not available")
+    return client
 
 # Structure in memory to store test results
 test_results = {}

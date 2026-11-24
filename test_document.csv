@@ -1,2 +1,11 @@
 test_name,status,failure_reason,duration_seconds
-test_raw_result_contains_all_template_fields,PASSED,,214.52285649999976
+test_result_contains_all_template_fields,PASSED,,178.23496030000388
+test_result_contains_expected_kpi_fields,PASSED,,147.87180509999962
+test_result_contains_expected_sensor_variable_fields,PASSED,,223.40841459999865
+test_result_contains_expected_display_graph_fields,PASSED,,152.4737516999994
+test_result_contains_expected_failure_modes_fields,PASSED,,194.4508999000027
+test_extended_contains_expected_fields,PASSED,,186.1840867999963
+test_contribution_info_contains_expected_fields,FAILED,"tests\test_deterministic.py:156: in test_contribution_info_contains_expected_fields | if field not in raw_result.get(""failureModes"", [{}])[0].get(""extended"", {}).get(""contributionInfo"", {}) | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | E   AttributeError: 'str' object has no attribute 'get'",161.96454490000178
+test_factors_contains_expected_fields,FAILED,"tests\test_deterministic.py:175: in test_factors_contains_expected_fields | if field not in raw_result.get(""failureModes"", [{}])[0].get(""extended"", {}).get(""factors"", {}) | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | E   AttributeError: 'str' object has no attribute 'get'",422.518684900002
+test_causes_contains_expected_fields,FAILED,"tests\test_deterministic.py:196: in test_causes_contains_expected_fields | assert not missing_causes_fields, f""there are missing causes fields: {missing_causes_fields}"" | E   AssertionError: there are missing causes fields: ['causeId', 'name', 'description', 'advice'] | E   assert not ['causeId', 'name', 'description', 'advice']",173.6523406999986
+test_advice_contains_expected_fields,FAILED,"tests\test_deterministic.py:213: in test_advice_contains_expected_fields | if field not in raw_result.get(""failureModes"", [{}])[0].get(""causes"", {}).get(""advice"", {}) | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | E   AttributeError: 'list' object has no attribute 'get'",311.2829487000017

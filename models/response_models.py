@@ -50,3 +50,8 @@ class FailureModeResponse(BaseModel):
     name: str
     description: str
     extended: List[Any]
+    expression: str
+    core_sensors: List[Any]
+    extra_sensors: List[Any]
+    
+

@@ -1,13 +1,13 @@
 from typing import List, Optional, Any, Dict
 from pydantic import BaseModel
-from .sensor_variables import sensor_variable
+from .sensor_variables import SensorVariable
 
-class asset_template(BaseModel):
+class AssetTemplate(BaseModel):
     templateName: str
     templateDescription: Optional[str] = ""
     graphic: Optional[str] = ""
     sensorRoles: Optional[Any] = None
-    sensorVariables: List[sensor_variable] = []
+    sensorVariables: List[SensorVariable] = []
     KPIs: Optional[Any] = None
     assetSpecifications: Optional[Any] = None
     displayGraphs: Optional[Any] = None

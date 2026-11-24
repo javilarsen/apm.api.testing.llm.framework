@@ -1,7 +1,7 @@
 from typing import List, Optional, Any, Dict
 from pydantic import BaseModel
 
-class strem_properties(BaseModel):
+class StreamProperties(BaseModel):
     name: str
     description: str
     expression: str

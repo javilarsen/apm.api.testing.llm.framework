@@ -1,12 +1,12 @@
 from typing import List, Optional, Any, Dict
 from pydantic import BaseModel
 
-class display_graphs(BaseModel):
+class DisplayGraphs(BaseModel):
     name: str
     description: str
     expression: str
     xLabel: str
-    xUom: str
+    xUoM: str
     yLabel: str
-    yUom: str
+    yUoM: str
     fixedRowCount: bool

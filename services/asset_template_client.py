@@ -1,14 +1,16 @@
 import time
+from typing import Optional
 import requests
 from config.settings import settings
 from models.request_models import AssetTemplateRequest
-from typing import Optional
-import requests
+from services.base_client import BaseClient  # Suponiendo que está en este archivo
 
-class AssetTemplateClient:
-    def __init__(self, session: Optional[requests.Session] = None):
-        self.session = session or requests.Session()
-        self.session.headers.update(settings.DEFAULT_HEADERS)
+class AssetTemplateClient(BaseClient):
+    def __init__(self, base_url: str = settings.API_BASE_URL, session: Optional[requests.Session] = None):
+        super().__init__(base_url=base_url)
+        if session:
+            self.session = session
+            self.session.headers.update(settings.DEFAULT_HEADERS)
 
     def _parse_response_json(self, response: requests.Response, endpoint: str) -> dict:
         try:
@@ -22,8 +24,10 @@ class AssetTemplateClient:
             raise ValueError(f"'{endpoint}' returned invalid JSON") from exc
 
     def check_health(self) -> dict:
-        response = self.session.get(settings.HEALTH_URL, timeout=settings.REQUEST_TIMEOUT_SECONDS)
+        # Usamos el método .get() heredado de BaseClient (endpoint relativo)
+        response = self.get(settings.HEALTH_URL, timeout=settings.REQUEST_TIMEOUT_SECONDS)
         health_data = self._parse_response_json(response, settings.HEALTH_URL)
+        
         if not isinstance(health_data, dict) or health_data.get("status") != "ok":
             raise ValueError("The API health response was invalid or not ready")
         return health_data
@@ -32,8 +36,8 @@ class AssetTemplateClient:
         # 1. Health check
         self.check_health()
 
-        # 2. Submit job
-        response = self.session.post(
+        # 2. Submit job (Usamos el método .post() heredado)
+        response = self.post(
             settings.SUBMIT_URL,
             json=request_data.to_payload(),
             timeout=settings.REQUEST_TIMEOUT_SECONDS
@@ -44,7 +48,7 @@ class AssetTemplateClient:
             raise ValueError("The API submission response did not contain a job_id")
         
         job_id = submission["job_id"]
-        status_url = f"{settings.SUBMIT_URL}/{job_id}"
+        status_endpoint = f"{settings.SUBMIT_URL}/{job_id}"
         deadline = time.monotonic() + settings.REQUEST_TIMEOUT_SECONDS
 
         # 3. Polling loop
@@ -53,11 +57,11 @@ class AssetTemplateClient:
             if remaining <= 0:
                 raise TimeoutError(f"Template generation exceeded {settings.REQUEST_TIMEOUT_SECONDS} seconds; job_id='{job_id}'")
 
-            resp_status = self.session.get(
-                status_url,
+            resp_status = self.get(
+                status_endpoint,
                 timeout=min(settings.REQUEST_TIMEOUT_SECONDS, remaining)
             )
-            status_data = self._parse_response_json(resp_status, status_url)
+            status_data = self._parse_response_json(resp_status, status_endpoint)
 
             if not isinstance(status_data, dict):
                 raise ValueError("The API status response was not a JSON object")
