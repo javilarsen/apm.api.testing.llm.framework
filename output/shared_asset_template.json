@@ -1,0 +1,2075 @@
+{
+  "request_metadata": {
+    "equipment_name": "Motor",
+    "phase_text": "Please, generate an asset template for the next equipment: Motor. It must contain the following sections: kpi, sensors, Display Graphs, failureModes, offlineCondition. The KPIs that I need are: BearingTempMargin. The sensors that I need are: Bearing Temperature, Bearing Vibration. The failure modes that I need are: Bearing Overheating, Excessive Bearing Vibration. Please exclude the following KPIs: BearingTempUtilization. Please exclude the following sensors: Flow. Please exclude the following failure modes: Insufficient Pump Discharge Pressure.",
+    "inclusions": {
+      "sections": [
+        "kpi",
+        "sensors",
+        "Display Graphs",
+        "failureModes",
+        "offlineCondition"
+      ],
+      "kpi_names": [
+        "BearingTempMargin"
+      ],
+      "sensor_names": [
+        "Bearing Temperature",
+        "Bearing Vibration"
+      ],
+      "failure_modes": [
+        "Bearing Overheating",
+        "Excessive Bearing Vibration"
+      ],
+      "display_graphs_caracteristics": [],
+      "offline_condition_details": []
+    },
+    "exclusions": {
+      "kpi_names": [
+        "BearingTempUtilization"
+      ],
+      "sensor_names": [
+        "Flow"
+      ],
+      "failure_modes": [
+        "Insufficient Pump Discharge Pressure"
+      ]
+    }
+  },
+  "raw_result": {
+    "templateName": "Motor",
+    "templateDescription": "",
+    "graphic": "",
+    "sensorRoles": null,
+    "sensorVariables": [
+      {
+        "name": "Ambient Temperature",
+        "description": "Temperature of the ambient air surrounding the motor installation.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Bearing Temperature DE",
+        "description": "Temperature of the drive end bearing of the motor.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Bearing Temperature NDE",
+        "description": "Temperature of the non-drive end bearing of the motor.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Cable Entry Temperature",
+        "description": "Temperature at the cable entry or terminal box cable glands of the motor.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Cooling Air Flow",
+        "description": "Volumetric flow rate of cooling air supplied to or drawn through the motor.",
+        "uom": "VOLUME-FLOW::MMcuft/hr",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Cooling Fan Current",
+        "description": "Electrical current drawn by the motor cooling fan (if separately driven).",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Coupling Vibration",
+        "description": "Overall vibration measured on the shaft coupling between motor and driven equipment.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Drive End Bearing Temperature",
+        "description": "Temperature of the motor drive end bearing (duplicate of Bearing Temperature DE, kept as alias).",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Driven Equipment Vibration",
+        "description": "Overall vibration level measured on the driven equipment connected to the motor.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Foundation Vibration",
+        "description": "Vibration level measured on the motor foundation or baseplate.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Humidity in Motor Room",
+        "description": "Relative humidity of the air in the motor room or enclosure.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Load Demand",
+        "description": "Requested mechanical load or torque demand from the driven equipment or process control system.",
+        "uom": "POWER::kW",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Load Equipment Status",
+        "description": "Status indication of the driven equipment (running, stopped, fault) associated with the motor.",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Load Shaft Torque",
+        "description": "Mechanical torque measured on the shaft of the driven equipment.",
+        "uom": "POWER::kW",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Load Torque",
+        "description": "Mechanical torque demand or measured torque at the driven equipment load.",
+        "uom": "POWER::kW",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Load Torque Estimate",
+        "description": "Estimated mechanical torque at the driven equipment based on motor electrical measurements.",
+        "uom": "POWER::kW",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Shaft Speed\"!=0, \"Motor Active Power\"*9550/\"Motor Shaft Speed\", 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Lubricant Flow Rate",
+        "description": "Flow rate of lubricant supplied to the motor bearings or lubrication system.",
+        "uom": "VOLUME-FLOW::MMgal/min",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Lubricant Pressure",
+        "description": "Pressure of the lubricant in the motor bearing lubrication circuit.",
+        "uom": "PRESSURE::bar",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Lubricant Temperature",
+        "description": "Temperature of the lubricant supplied to the motor bearings.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Active Power",
+        "description": "Real (active) electrical power consumed by the motor.",
+        "uom": "POWER::kW",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Bearing Temperature DE",
+        "description": "Temperature of the motor drive end bearing.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Bearing Temperature NDE",
+        "description": "Temperature of the motor non-drive end bearing.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Current",
+        "description": "Total line current drawn by the motor.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Differential Protection Status",
+        "description": "Status of the motor differential protection relay (healthy, alarm, trip).",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Frame Temperature",
+        "description": "Surface temperature of the motor frame or housing.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Frame Vibration",
+        "description": "Overall vibration level measured on the motor frame.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Frame Vibration RMS",
+        "description": "RMS overall vibration level measured on the motor frame.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": false,
+        "expression": "RMS(\"Motor Frame Vibration\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Insulation Resistance",
+        "description": "Electrical insulation resistance of the motor windings to ground.",
+        "uom": "RESISTANCE::megaohm",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Line Current",
+        "description": "Average line current of the three phases supplying the motor.",
+        "uom": "CURRENT::amp",
+        "convertUoM": false,
+        "expression": "AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Line Voltage",
+        "description": "Line-to-line voltage of the supply feeding the motor.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": false,
+        "expression": "AVG(\"Supply Voltage L1 - L2\",\"Supply Voltage L2 - L3\",\"Supply Voltage L3 - L1\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Load Torque",
+        "description": "Mechanical torque delivered by the motor to the driven equipment shaft.",
+        "uom": "POWER::kW",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Shaft Speed\"!=0, \"Motor Active Power\"*9550/\"Motor Shaft Speed\", 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Phase Current A",
+        "description": "Current in phase A of the motor supply.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Phase Current B",
+        "description": "Current in phase B of the motor supply.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Phase Current C",
+        "description": "Current in phase C of the motor supply.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Power Factor",
+        "description": "Power factor of the motor, representing the phase angle between voltage and current.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Active Power\"!=0 AND \"Motor Line Voltage\"!=0 AND \"Motor Line Current\"!=0, \"Motor Active Power\"/(SQRT(3)*\"Motor Line Voltage\"*\"Motor Line Current\"), 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Protection Relay Status",
+        "description": "Overall status of the motor protection relay (ready, alarm, trip).",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Shaft Speed",
+        "description": "Rotational speed of the motor shaft.",
+        "uom": "FREQUENCY::Hz",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Speed",
+        "description": "Rotational speed of the motor, typically equivalent to motor shaft speed.",
+        "uom": "FREQUENCY::Hz",
+        "convertUoM": false,
+        "expression": "\"Motor Shaft Speed\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Start Command Signal",
+        "description": "Control signal indicating a start command to the motor.",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Stator Temperature",
+        "description": "Temperature of the motor stator core or frame near the stator.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Terminal Voltage",
+        "description": "Voltage measured at the motor terminals.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Torque",
+        "description": "Mechanical torque produced by the motor at its shaft.",
+        "uom": "POWER::kW",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Shaft Speed\"!=0, \"Motor Active Power\"*9550/\"Motor Shaft Speed\", 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Vibration Axial",
+        "description": "Axial vibration measured on the motor housing or bearing housings.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Vibration Overall",
+        "description": "Overall broadband vibration level measured on the motor.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Vibration Overall RMS",
+        "description": "RMS overall vibration level measured on the motor.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": false,
+        "expression": "RMS(\"Motor Vibration Overall\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Vibration Radial DE",
+        "description": "Radial vibration measured at the motor drive end bearing housing.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Vibration Radial NDE",
+        "description": "Radial vibration measured at the motor non-drive end bearing housing.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Winding Temperature",
+        "description": "Temperature of the motor stator windings.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Non Drive End Bearing Temperature",
+        "description": "Temperature of the motor non-drive end bearing (alias of Bearing Temperature NDE).",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Phase Imbalance",
+        "description": "Calculated imbalance between phase currents of the motor supply.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": false,
+        "expression": "IF(AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\")!=0, 100*MAX(ABS(\"Phase L1 Current\"-AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\")),ABS(\"Phase L2 Current\"-AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\")),ABS(\"Phase L3 Current\"-AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\")))/AVG(\"Phase L1 Current\",\"Phase L2 Current\",\"Phase L3 Current\"), 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Phase L1 Current",
+        "description": "Current in supply phase L1 feeding the motor.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Phase L2 Current",
+        "description": "Current in supply phase L2 feeding the motor.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Phase L3 Current",
+        "description": "Current in supply phase L3 feeding the motor.",
+        "uom": "CURRENT::amp",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Rotor Speed",
+        "description": "Rotational speed of the motor rotor, typically equal to shaft speed minus slip effects.",
+        "uom": "FREQUENCY::Hz",
+        "convertUoM": false,
+        "expression": "\"Motor Shaft Speed\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Alignment Offset",
+        "description": "Measured or calculated offset of shaft alignment between motor and driven equipment.",
+        "uom": "LENGTH::mm",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Axial Vibration",
+        "description": "Axial vibration measured on the motor shaft or coupling.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Radial Vibration",
+        "description": "Radial vibration measured on the motor shaft or coupling.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Torque",
+        "description": "Mechanical torque measured directly on the motor shaft.",
+        "uom": "POWER::kW",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Vibration Axial",
+        "description": "Axial vibration measured on the shaft (alias of Shaft Axial Vibration).",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Shaft Vibration Overall",
+        "description": "Overall vibration level measured on the shaft or coupling.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Start Frequency Counter",
+        "description": "Counter of motor start events over a defined period.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Starter Contactor Status",
+        "description": "Status of the motor starter contactor (open, closed, fault).",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Stator Winding Temperature",
+        "description": "Temperature of the motor stator windings (phase coils).",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Supply Frequency",
+        "description": "Electrical supply frequency feeding the motor.",
+        "uom": "FREQUENCY::Hz",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Supply Voltage",
+        "description": "Overall supply voltage level to the motor, typically average of line-to-line voltages.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": false,
+        "expression": "AVG(\"Supply Voltage L1 - L2\",\"Supply Voltage L2 - L3\",\"Supply Voltage L3 - L1\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Supply Voltage L1 - L2",
+        "description": "Line-to-line voltage between phases L1 and L2.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Supply Voltage L2 - L3",
+        "description": "Line-to-line voltage between phases L2 and L3.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Supply Voltage L3 - L1",
+        "description": "Line-to-line voltage between phases L3 and L1.",
+        "uom": "VOLTAGE::volt",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Terminal Box Humidity",
+        "description": "Relative humidity inside the motor terminal box.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Terminal Box Temperature",
+        "description": "Temperature inside the motor terminal box.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Vibration Overall RMS",
+        "description": "RMS overall vibration level for the motor or shaft as measured by a general vibration sensor.",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": false,
+        "expression": "RMS(\"Motor Vibration Overall\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Running Status",
+        "description": "Indication whether the motor is running based on shaft speed or current.",
+        "uom": "::",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Shaft Speed\">0 OR \"Motor Current\">0, 1, 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Start Attempts",
+        "description": "Total number of motor start attempts counted over time.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": false,
+        "expression": "SUM(\"Start Frequency Counter\")",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Thermal Load Estimate",
+        "description": "Estimated thermal loading of the motor based on winding temperature and ambient conditions.",
+        "uom": "NUM-CONC::1e6/l",
+        "convertUoM": false,
+        "expression": "IF(\"Stator Winding Temperature\"!=0, 100*\"Stator Winding Temperature\"/(\"Stator Winding Temperature\"+\"Ambient Temperature\"), 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Apparent Power",
+        "description": "Apparent electrical power based on line voltage and current.",
+        "uom": "POWER::MW",
+        "convertUoM": false,
+        "expression": "1.732 * \"Motor Line Voltage\" * \"Motor Line Current\" / 1000000",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Phase Current Imbalance",
+        "description": "Percentage imbalance between motor phase currents indicating asymmetry.",
+        "uom": "::%",
+        "convertUoM": false,
+        "expression": "IF(AVG(\"Motor Phase Current A\",\"Motor Phase Current B\",\"Motor Phase Current C\") != 0, 100 * (MAX(\"Motor Phase Current A\",\"Motor Phase Current B\",\"Motor Phase Current C\") - MIN(\"Motor Phase Current A\",\"Motor Phase Current B\",\"Motor Phase Current C\")) / AVG(\"Motor Phase Current A\",\"Motor Phase Current B\",\"Motor Phase Current C\"), 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Rotor Speed Slip",
+        "description": "Percentage slip between synchronous speed and measured rotor speed.",
+        "uom": "::%",
+        "convertUoM": false,
+        "expression": "IF(\"Synchronous Speed\" != 0, 100 * (\"Synchronous Speed\" - \"Motor Shaft Speed\") / \"Synchronous Speed\", 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Synchronous Speed",
+        "description": "Calculated synchronous speed based on supply frequency and motor pole count.",
+        "uom": "VFLOW-RPM::cuft/min/rpm",
+        "convertUoM": false,
+        "expression": "120 * \"Supply Frequency\" / \"Motor Pole Count\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Pole Count",
+        "description": "Configured number of poles for the motor used in speed calculations.",
+        "uom": "::",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Mechanical Power",
+        "description": "Mechanical output power calculated from torque and speed.",
+        "uom": "POWER::kW",
+        "convertUoM": false,
+        "expression": "\"Motor Torque\" * \"Motor Shaft Speed\" * 2 * 3.14159 / 60000",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Efficiency",
+        "description": "Ratio of mechanical output power to electrical input power expressed as percentage.",
+        "uom": "::%",
+        "convertUoM": false,
+        "expression": "IF(\"Motor Active Power\" != 0, 100 * \"Motor Mechanical Power\" / \"Motor Active Power\", 0)",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Winding Temperature Rise",
+        "description": "Temperature rise of motor windings above ambient.",
+        "uom": "DELTA-T::C",
+        "convertUoM": false,
+        "expression": "\"Stator Winding Temperature\" - \"Ambient Temperature\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Bearing Temperature Differential",
+        "description": "Temperature difference between drive end and non-drive end bearings.",
+        "uom": "DELTA-T::C",
+        "convertUoM": false,
+        "expression": "\"Drive End Bearing Temperature\" - \"Non Drive End Bearing Temperature\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Motor Thermal Overload Margin",
+        "description": "Margin between current winding temperature and configured thermal trip limit.",
+        "uom": "DELTA-T::C",
+        "convertUoM": false,
+        "expression": "\"Stator Thermal Trip Limit\" - \"Stator Winding Temperature\"",
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      },
+      {
+        "name": "Stator Thermal Trip Limit",
+        "description": "Configured maximum allowable stator winding temperature before overload trip.",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": null,
+        "expression": null,
+        "floor": null,
+        "lolo": null,
+        "lo": null,
+        "hi": null,
+        "hihi": null,
+        "ceiling": null
+      }
+    ],
+    "KPIs": [
+      {
+        "name": "LoadUtilization",
+        "description": "Ratio of actual mechanical power output to rated power, indicating how heavily the motor is loaded.",
+        "expression": "IF(\"RatedPowerOutput\"!=0, 100 * \"Motor Mechanical Power\" / \"RatedPowerOutput\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "TorqueUtilization",
+        "description": "Percentage of rated torque currently being delivered by the motor shaft.",
+        "expression": "IF(\"RatedTorque\"!=0, 100 * \"Motor Torque\" / \"RatedTorque\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "SpeedDeviation",
+        "description": "Deviation of actual rotor speed from rated speed, useful for detecting slip or load-related speed changes.",
+        "expression": "\"Rotor Speed\" - \"RatedSpeed\"",
+        "uom": "VELOCITY::m/sec",
+        "convertUoM": true
+      },
+      {
+        "name": "SlipFromDesign",
+        "description": "Percentage slip relative to synchronous design speed, indicating electromagnetic loading and rotor condition.",
+        "expression": "IF(\"SynchronousSpeedDesign\"!=0, 100 * (\"SynchronousSpeedDesign\" - \"Rotor Speed\") / \"SynchronousSpeedDesign\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "ElectricalLoading",
+        "description": "Percentage of rated line current being drawn, indicating electrical loading of the motor.",
+        "expression": "IF(\"RatedLineCurrent\"!=0, 100 * \"Motor Line Current\" / \"RatedLineCurrent\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "VoltageDeviation",
+        "description": "Percentage deviation of actual motor terminal voltage from rated line voltage.",
+        "expression": "IF(\"RatedLineVoltage\"!=0, 100 * (\"Motor Terminal Voltage\" - \"RatedLineVoltage\") / \"RatedLineVoltage\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "CoolingAirFlowMargin",
+        "description": "Margin between actual cooling air flow and design requirement, indicating adequacy of ventilation.",
+        "expression": "IF(\"CoolingAirFlowDesign\"!=0, 100 * (\"Cooling Air Flow\" - \"CoolingAirFlowDesign\") / \"CoolingAirFlowDesign\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "LubricationFlowCompliance",
+        "description": "Compliance of actual lubricant flow rate with design specification, important for bearing health.",
+        "expression": "IF(\"LubricantFlowRateDesign\"!=0, 100 * \"Lubricant Flow Rate\" / \"LubricantFlowRateDesign\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "ThermalStressIndex",
+        "description": "Index of motor winding temperature rise relative to the design temperature rise class.",
+        "expression": "IF(\"TemperatureRiseClass\"!=0, 100 * \"Motor Winding Temperature Rise\" / \"TemperatureRiseClass\", 0)",
+        "uom": "::%",
+        "convertUoM": false
+      },
+      {
+        "name": "BearingThermalSeverity",
+        "description": "Severity of bearing temperature differential relative to ambient, indicating bearing overheating risk.",
+        "expression": "(\"Bearing Temperature Differential\" - (\"Ambient Temperature\" - \"AmbientTempMaxDesign\"))",
+        "uom": "TEMPERATURE::C",
+        "convertUoM": false
+      }
+    ],
+    "assetSpecifications": [
+      {
+        "name": "RatedPowerOutput",
+        "description": "Nominal mechanical power delivered at motor shaft under rated operating conditions.",
+        "uom": "POWER::kW",
+        "value": null
+      },
+      {
+        "name": "RatedLineVoltage",
+        "description": "Nominal line-to-line supply voltage for which the motor is designed.",
+        "uom": "VOLTAGE::volt",
+        "value": null
+      },
+      {
+        "name": "RatedLineCurrent",
+        "description": "Phase line current drawn by the motor at rated load and rated voltage.",
+        "uom": "CURRENT::amp",
+        "value": null
+      },
+      {
+        "name": "RatedFrequency",
+        "description": "Supply frequency at which the motor is designed to operate.",
+        "uom": "FREQUENCY::Hz",
+        "value": null
+      },
+      {
+        "name": "RatedSpeed",
+        "description": "Steady-state shaft rotational speed at rated load and frequency.",
+        "uom": "FREQUENCY::rpm",
+        "value": null
+      },
+      {
+        "name": "SynchronousSpeedDesign",
+        "description": "Calculated synchronous speed based on motor pole count and rated frequency.",
+        "uom": "FREQUENCY::rpm",
+        "value": null
+      },
+      {
+        "name": "PoleCountDesign",
+        "description": "Number of magnetic poles in the motor stator winding.",
+        "uom": "::",
+        "value": null
+      },
+      {
+        "name": "LockedRotorCurrent",
+        "description": "Current drawn at rated voltage with rotor locked (starting current).",
+        "uom": "CURRENT::amp",
+        "value": null
+      },
+      {
+        "name": "LockedRotorTorque",
+        "description": "Developed torque at standstill when rated voltage is applied.",
+        "uom": "WORK::N-m",
+        "value": null
+      },
+      {
+        "name": "PullOutTorque",
+        "description": "Maximum torque the motor can develop without losing synchronism at rated voltage and frequency.",
+        "uom": "WORK::N-m",
+        "value": null
+      },
+      {
+        "name": "RatedTorque",
+        "description": "Continuous torque available at the shaft at rated power and speed.",
+        "uom": "WORK::N-m",
+        "value": null
+      },
+      {
+        "name": "EfficiencyFullLoad",
+        "description": "Motor efficiency at rated load, expressed as output power divided by input power.",
+        "uom": "::%",
+        "value": null
+      },
+      {
+        "name": "EfficiencyHalfLoad",
+        "description": "Motor efficiency at 50% of rated load.",
+        "uom": "::%",
+        "value": null
+      },
+      {
+        "name": "PowerFactorFullLoad",
+        "description": "Displacement power factor at rated load and rated voltage.",
+        "uom": "::",
+        "value": null
+      },
+      {
+        "name": "PowerFactorHalfLoad",
+        "description": "Displacement power factor at 50% of rated load.",
+        "uom": "::",
+        "value": null
+      },
+      {
+        "name": "TemperatureRiseClass",
+        "description": "Allowable temperature rise of motor windings above ambient for the specified insulation class.",
+        "uom": "DELTA-T::K",
+        "value": null
+      },
+      {
+        "name": "AmbientTempMaxDesign",
+        "description": "Maximum ambient temperature for which the motor nameplate ratings apply.",
+        "uom": "TEMPERATURE::C",
+        "value": null
+      },
+      {
+        "name": "AmbientTempMinDesign",
+        "description": "Minimum ambient temperature for which the motor can start and operate reliably.",
+        "uom": "TEMPERATURE::C",
+        "value": null
+      },
+      {
+        "name": "InsulationResistanceMin",
+        "description": "Minimum acceptable insulation resistance of windings measured at reference temperature.",
+        "uom": "ELEC-RESIST::ohm-m",
+        "value": null
+      },
+      {
+        "name": "ThermalOverloadTimeConst",
+        "description": "Thermal time constant representing motor heating response under overload.",
+        "uom": "TIME::min",
+        "value": null
+      },
+      {
+        "name": "ServiceFactor",
+        "description": "Multiplier of rated power that the motor can deliver continuously under specified conditions.",
+        "uom": "::",
+        "value": null
+      },
+      {
+        "name": "StartingTimeMax",
+        "description": "Maximum permissible duration of a single start from cold condition at rated voltage.",
+        "uom": "TIME::sec",
+        "value": null
+      },
+      {
+        "name": "StartsPerHourMax",
+        "description": "Maximum allowable number of starts per hour without exceeding thermal limits.",
+        "uom": "LN-INV-TIME::ln(1/hr)",
+        "value": null
+      },
+      {
+        "name": "VibrationVelocityLimit",
+        "description": "Maximum allowable overall vibration velocity at motor frame under rated conditions.",
+        "uom": "VELOCITY::mm/day",
+        "value": null
+      },
+      {
+        "name": "NoisePressureLevel",
+        "description": "A-weighted sound pressure level measured at 1 m distance under rated operation.",
+        "uom": "SOUND-LEVEL::decibels",
+        "value": null
+      },
+      {
+        "name": "CoolingAirFlowDesign",
+        "description": "Required cooling air volumetric flow rate through or around the motor for rated operation.",
+        "uom": "VOLUME-FLOW::MMcuft/hr",
+        "value": null
+      },
+      {
+        "name": "LubricantFlowRateDesign",
+        "description": "Required lubricant flow rate to bearings for continuous operation.",
+        "uom": "VOLUME-FLOW::MMgal/hr",
+        "value": null
+      },
+      {
+        "name": "LubricantPressureDesign",
+        "description": "Design lubricant supply pressure at bearing inlets.",
+        "uom": "PRESSURE::bar",
+        "value": null
+      },
+      {
+        "name": "WindingResistancePhase",
+        "description": "DC resistance of one stator phase winding at reference temperature.",
+        "uom": "ELEC-RESIST::ohm-m",
+        "value": null
+      },
+      {
+        "name": "RotorInertia",
+        "description": "Mass moment of inertia of rotor and shaft assembly referred to motor shaft.",
+        "uom": "MOM-INERTIA::kg-sqm",
+        "value": null
+      },
+      {
+        "name": "FrameSizeIndex",
+        "description": "Standardized frame size index defining mounting and shaft dimensions.",
+        "uom": "::",
+        "value": null
+      },
+      {
+        "name": "EnergyCostRate",
+        "description": "Cost of electrical energy consumed per unit of motor input energy.",
+        "uom": "ENERGY-PRICE::$/MJ",
+        "value": null
+      }
+    ],
+    "displayGraphs": [
+      {
+        "name": "Efficiency vs Load (Motor Performance Curve)",
+        "description": "OEM efficiency curve showing motor efficiency as a function of mechanical load relative to rated torque.",
+        "expression": "[25.0, 40.0, 50.0, 75.0, 100.0, 125.0],[88.0, 92.0, 94.0, 96.0, 97.0, 95.0]",
+        "xLabel": "Load / Rated Torque",
+        "xUoM": "::%",
+        "yLabel": "Motor Efficiency",
+        "yUoM": "::%",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Power Factor vs Load",
+        "description": "Design curve of motor power factor versus load, based on PowerFactorHalfLoad and PowerFactorFullLoad specifications.",
+        "expression": "[25.0, 50.0, 75.0, 100.0, 125.0],[0.75, 0.82, 0.88, 0.92, 0.9]",
+        "xLabel": "Load / Rated Torque",
+        "xUoM": "::%",
+        "yLabel": "Power Factor",
+        "yUoM": "::",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Torque-Speed Characteristic",
+        "description": "Typical induction motor torque-speed curve including locked-rotor torque, rated torque at rated speed, and pull-out torque.",
+        "expression": "[0.0, 300.0, 600.0, 900.0, 1200.0, 1400.0, 1450.0, 1500.0],[150.0, 160.0, 170.0, 160.0, 140.0, 100.0, 100.0, 0.0]",
+        "xLabel": "Rotor Speed",
+        "xUoM": "VFLOW-RPM::cuft/min/rpm",
+        "yLabel": "Torque / Rated Torque",
+        "yUoM": "::%",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Current vs Load",
+        "description": "Design stator current as a function of mechanical load, referenced to RatedLineCurrent and LockedRotorCurrent.",
+        "expression": "[0.0, 25.0, 50.0, 75.0, 100.0, 125.0],[30.0, 55.0, 75.0, 90.0, 100.0, 115.0]",
+        "xLabel": "Load / Rated Torque",
+        "xUoM": "::%",
+        "yLabel": "Stator Current / Rated Line Current",
+        "yUoM": "::%",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Temperature Rise vs Load",
+        "description": "Motor winding temperature rise above ambient versus load, consistent with TemperatureRiseClass and AmbientTempMaxDesign.",
+        "expression": "[25.0, 50.0, 75.0, 100.0, 125.0],[30.0, 45.0, 60.0, 75.0, 90.0]",
+        "xLabel": "Load / Rated Torque",
+        "xUoM": "::%",
+        "yLabel": "Winding Temperature Rise",
+        "yUoM": "TEMPERATURE::C",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Vibration Velocity vs Speed",
+        "description": "OEM vibration limit curve showing vibration velocity versus shaft speed, referenced to VibrationVelocityLimit.",
+        "expression": "[900.0, 1050.0, 1200.0, 1350.0, 1500.0],[1.5, 1.8, 2.0, 2.1, 2.2]",
+        "xLabel": "Shaft Speed",
+        "xUoM": "VFLOW-RPM::cuft/min/rpm",
+        "yLabel": "Vibration Velocity",
+        "yUoM": "VELOCITY::mm/day",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Cooling Air Flow vs Motor Load",
+        "description": "Design cooling air flow requirement versus motor load, referenced to CoolingAirFlowDesign.",
+        "expression": "[25.0, 50.0, 75.0, 100.0, 125.0],[60.0, 80.0, 95.0, 100.0, 110.0]",
+        "xLabel": "Load / Rated Torque",
+        "xUoM": "::%",
+        "yLabel": "Cooling Air Flow",
+        "yUoM": "VOLUME-FLOW::MMcuft/hr",
+        "fixedRowCount": false
+      },
+      {
+        "name": "Lubricant Flow vs Motor Speed",
+        "description": "Design lubricant flow rate to bearings versus shaft speed, referenced to LubricantFlowRateDesign.",
+        "expression": "[900.0, 1050.0, 1200.0, 1350.0, 1500.0],[70.0, 80.0, 90.0, 100.0, 110.0]",
+        "xLabel": "Shaft Speed",
+        "xUoM": "VFLOW-RPM::cuft/min/rpm",
+        "yLabel": "Lubricant Flow Rate",
+        "yUoM": "MASS-FLOW::Ggm/hr",
+        "fixedRowCount": false
+      }
+    ],
+    "streamProperties": [],
+    "offlineCondition": {
+      "name": "",
+      "description": null,
+      "expression": "",
+      "extendHours": null
+    },
+    "failureModes": [
+      {
+        "libraryFailureModeId": "91ee5367-ff0f-4800-845b-3ec30cc9cce4",
+        "name": "Stator Winding Insulation Breakdown",
+        "description": "Electrical insulation between stator windings and between windings and core degrades, leading to partial discharge, short circuits, overheating, and eventual motor trip or failure.",
+        "extended": "{\"ProblemCode\": \"ELE\", \"SubSystem\": \"Stator windings\", \"ProcessFunction\": \"Provides electromagnetic field for torque generation by conducting three-phase current through insulated copper windings.\", \"Impact\": \"Phase-to-phase or phase-to-ground faults, rapid overheating, potential motor trip, damage to core and rotor, risk of fire and extended unplanned downtime.\", \"Priority\": 2, \"Severity\": 9, \"Detection\": 7, \"Likelihood\": 4, \"RPN\": 252, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Stator Winding Temperature\", \"contribution\": \"85\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Phase Current A\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Phase Current B\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Phase Current C\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Insulation Resistance\", \"contribution\": \"90\", \"condition\": \"<Lo\", \"order\": 4, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Differential Protection Status\", \"contribution\": \"60\", \"condition\": \">HiHi\", \"order\": 5, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"91ee5367-ff0f-4800-845b-3ec30cc9cce4\"}",
+        "expression": "((\"Stator Winding Temperature\".>Hi) * 85+(\"Motor Phase Current A\".>Hi) * 70+(\"Motor Phase Current B\".>Hi) * 70+(\"Motor Phase Current C\".>Hi) * 70+(\"Motor Insulation Resistance\".<Lo) * 90+(\"Motor Differential Protection Status\".>HiHi) * 60)",
+        "core_sensors": [
+          "Stator Winding Temperature",
+          "Motor Phase Current A",
+          "Motor Phase Current B",
+          "Motor Phase Current C",
+          "Motor Insulation Resistance",
+          "Motor Differential Protection Status"
+        ],
+        "extra_sensors": [
+          "Motor Frame Temperature",
+          "Ambient Temperature",
+          "Supply Voltage L1 - L2",
+          "Supply Voltage L2 - L3",
+          "Supply Voltage L3 - L1",
+          "Motor Vibration Overall",
+          "Motor Load Torque",
+          "Motor Speed",
+          "Cooling Air Flow",
+          "Cooling Fan Current",
+          "Terminal Box Temperature",
+          "Humidity in Motor Room"
+        ],
+        "causes": [
+          {
+            "causeId": "7fa372ae-c1fc-45e3-b1cb-95ce88515ccb",
+            "name": "Thermal Aging of Winding Insulation",
+            "description": "Has the motor operated above nameplate temperature class (e.g., Class F/B) for extended periods?|Do temperature logs or RTD readings show frequent excursions near or above alarm limits?|Is the motor installed in a location with poor cooling air circulation or high ambient temperature?|Are there signs of discoloration or hardened/brittle insulation on winding end-turns during inspection?",
+            "advice": [
+              {
+                "adviceId": "2010cf15-ef1d-459a-a625-174206137ce2",
+                "description": "Trend stator temperature (if RTDs or thermistors are available) and set alarms at conservative limits below insulation class rating."
+              },
+              {
+                "adviceId": "b4bceed8-c367-4b17-8d1e-0df81dd53d38",
+                "description": "Improve cooling by cleaning motor cooling fins, ensuring unobstructed airflow, and verifying operation of any external fans or ventilation systems."
+              },
+              {
+                "adviceId": "d23047a8-2579-45ed-b2a9-863a861967ea",
+                "description": "Verify motor loading against nameplate; reduce mechanical load or resize motor if continuous operation is near or above rated current."
+              },
+              {
+                "adviceId": "01f61ce1-1910-4f5e-97a2-4fd55b4be524",
+                "description": "Perform periodic insulation resistance and polarization index tests to detect insulation aging and plan rewind before catastrophic failure."
+              }
+            ]
+          },
+          {
+            "causeId": "45a2cca9-9a68-4228-877f-c9f3e7263c7b",
+            "name": "Contamination of Windings with Dust, Oil, or Chemicals",
+            "description": "Is there visible dust, oil mist, or chemical residue on the windings or inside the terminal box?|Is the motor operating in a dusty, oily, or corrosive atmosphere without adequate enclosure rating (e.g., TEFC vs ODP)?|Are there signs of tracking marks or carbonized paths on insulation surfaces?|Has there been any recent leak from nearby equipment (pumps, gearboxes, process lines) onto the motor?",
+            "advice": [
+              {
+                "adviceId": "718defee-0323-4554-be1c-847a7e4a6d24",
+                "description": "Inspect motor internals during outages and clean windings using dry compressed air and appropriate solvent methods per OEM guidance."
+              },
+              {
+                "adviceId": "b679e7b9-0dc8-434f-bb36-5f2a2be8cdb1",
+                "description": "Check for nearby oil or chemical leaks and repair them; install drip shields or deflectors to prevent contamination of the motor."
+              },
+              {
+                "adviceId": "6b471325-dbb9-4f94-b2e2-43c4b67988e4",
+                "description": "Confirm that motor enclosure type and IP rating are suitable for the environment; upgrade enclosure or relocate motor if necessary."
+              },
+              {
+                "adviceId": "edee7aaf-6e6c-457f-8f39-a23d9bb35909",
+                "description": "Implement regular housekeeping around the motor to minimize dust accumulation and maintain clear ventilation paths."
+              }
+            ]
+          },
+          {
+            "causeId": "b3bc630c-3740-4614-9311-1006885f958e",
+            "name": "Electrical Overstress from Voltage Spikes or Transients",
+            "description": "Are there frequent switching operations, VFD trips, or nearby large motor starts causing voltage transients on the bus?|Has surge protection or line filtering been installed and maintained?|Do power quality logs show high dv/dt, switching spikes, or lightning-induced surges?|Are there signs of localized insulation punctures or burn marks on specific coil sections?",
+            "advice": [
+              {
+                "adviceId": "7b6ed146-96a1-4b7b-9b7f-8b059b26a484",
+                "description": "Install or verify surge protection devices and line reactors on motor feeders, especially for motors on long cable runs or VFDs."
+              },
+              {
+                "adviceId": "12baf079-c98f-47e7-90bf-e63b3563db74",
+                "description": "Review power quality data and coordinate with electrical engineers to mitigate transient events (e.g., soft starters, controlled switching)."
+              },
+              {
+                "adviceId": "f5a8cad6-4e95-4eea-a884-534e140947a4",
+                "description": "Inspect and tighten all power connections to minimize arcing and localized overvoltage at loose terminals."
+              },
+              {
+                "adviceId": "e87a048f-f3b7-457e-9b12-5987fc41bf25",
+                "description": "Include periodic offline insulation tests (e.g., surge comparison test) for critical motors to detect early turn-to-turn weaknesses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "libraryFailureModeId": "281fe39f-5e32-4a6e-ae28-778d58f91b68",
+        "name": "Rotor or Shaft Misalignment",
+        "description": "The motor shaft centerline is not collinear with the driven equipment shaft, causing increased vibration, bearing loading, and premature mechanical failure.",
+        "extended": "{\"ProblemCode\": \"MIS\", \"SubSystem\": \"Rotor and Shaft Assembly\", \"ProcessFunction\": \"Transfers motor torque from the rotor to the driven equipment while maintaining concentric rotation and proper alignment.\", \"Impact\": \"Increased vibration and bearing loads, accelerated bearing and coupling wear, potential shaft cracking, reduced motor efficiency, and risk of sudden mechanical failure leading to unplanned downtime.\", \"Priority\": 4, \"Severity\": 8, \"Detection\": 6, \"Likelihood\": 5, \"RPN\": 240, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Shaft Vibration Overall\", \"contribution\": \"80\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Shaft Vibration Axial\", \"contribution\": \"75\", \"condition\": \">Hi\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Bearing Temperature DE\", \"contribution\": \"55\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Bearing Temperature NDE\", \"contribution\": \"45\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"281fe39f-5e32-4a6e-ae28-778d58f91b68\"}",
+        "expression": "((\"Shaft Vibration Overall\".>Hi) * 80+(\"Shaft Vibration Axial\".>Hi) * 75+(\"Motor Bearing Temperature DE\".>Hi) * 55+(\"Motor Bearing Temperature NDE\".>Hi) * 45)",
+        "core_sensors": [
+          "Shaft Vibration Overall",
+          "Shaft Vibration Axial",
+          "Motor Bearing Temperature DE",
+          "Motor Bearing Temperature NDE"
+        ],
+        "extra_sensors": [
+          "Motor Current",
+          "Motor Active Power",
+          "Rotor Speed",
+          "Motor Frame Vibration",
+          "Coupling Vibration",
+          "Ambient Temperature",
+          "Load Torque",
+          "Driven Equipment Vibration",
+          "Supply Voltage",
+          "Motor Stator Temperature"
+        ],
+        "causes": [
+          {
+            "causeId": "57e0595c-72f6-45ce-9aad-57900ee102ac",
+            "name": "Angular Misalignment at Coupling",
+            "description": "Do vibration measurements show elevated levels at 1× rotational frequency with phase differences across bearings?|Is there uneven wear pattern on coupling faces or flexible elements?|Has the motor or driven equipment been moved or shimmed recently without precision alignment tools?|Are coupling bolts or shims showing signs of fretting or looseness?",
+            "advice": [
+              {
+                "adviceId": "3c46b527-c424-4e14-a5fe-fbe492cc5b93",
+                "description": "Perform precision laser or dial indicator alignment of motor to driven equipment, checking both angular and parallel misalignment."
+              },
+              {
+                "adviceId": "39703ee0-9cd5-41ba-8183-876f9d488442",
+                "description": "Verify baseplate flatness and grout condition; repair or regrout if soft foot or uneven support is detected."
+              },
+              {
+                "adviceId": "874021c9-79f7-40c5-9a94-a97e759a2a66",
+                "description": "Replace worn coupling elements and torque coupling bolts to specified values using calibrated tools."
+              },
+              {
+                "adviceId": "6383e02f-391e-4522-a78c-ec6783d666ad",
+                "description": "Add alignment checks to the maintenance plan after any work that may disturb motor position (bearing change, foundation work, etc.)."
+              }
+            ]
+          },
+          {
+            "causeId": "716b2b5e-32c8-4f19-af85-2a3addf8967c",
+            "name": "Parallel (Offset) Misalignment at Coupling",
+            "description": "Are coupling hubs axially offset when checked with straightedge or feeler gauges?|Does vibration analysis indicate high radial vibration with misalignment signatures?|Is there abnormal bearing temperature rise on one side of the motor compared to the other?|Are coupling elastomer elements cracked or excessively compressed on one side?",
+            "advice": [
+              {
+                "adviceId": "f6b614f5-b40d-4188-8dc6-f316393053f1",
+                "description": "Measure and correct horizontal and vertical offset using laser alignment tools, ensuring within OEM tolerances."
+              },
+              {
+                "adviceId": "9ba0d7f2-de6f-4edb-8c12-a9e8866bbd61",
+                "description": "Check and correct soft foot by measuring foot lift-off and adjusting shims under each motor foot."
+              },
+              {
+                "adviceId": "d7e1d8f1-a166-4bc2-b9cd-6658fae66f23",
+                "description": "Confirm that foundation bolts are tight and that there is no movement of the baseplate during operation."
+              },
+              {
+                "adviceId": "29d61c31-dad9-4206-ab61-ff134045fafc",
+                "description": "Document final alignment readings and store them for comparison during future inspections."
+              }
+            ]
+          },
+          {
+            "causeId": "07f5f306-362a-421c-8ae5-75865c7a187a",
+            "name": "Thermal Growth-Induced Misalignment",
+            "description": "Does alignment appear acceptable when cold but vibration increases significantly after the motor reaches operating temperature?|Is the motor operating at elevated temperatures compared to the driven equipment?|Are there differences in foundation stiffness or thermal expansion between motor and driven machine bases?|Has thermal growth been considered in alignment targets (hot alignment offsets)?",
+            "advice": [
+              {
+                "adviceId": "a4566157-5ba6-4992-8718-70a8c8db0c6b",
+                "description": "Perform hot alignment checks after the motor reaches steady-state operating temperature and adjust alignment targets accordingly."
+              },
+              {
+                "adviceId": "79357980-e0ec-46a4-8a02-44a0fcd0a643",
+                "description": "Review OEM guidance on expected thermal growth and incorporate specified offsets into alignment procedures."
+              },
+              {
+                "adviceId": "e5db09f9-c164-4b84-bcfc-80b61e4c5384",
+                "description": "Improve cooling or insulation around the motor to reduce excessive temperature gradients across the machine train."
+              },
+              {
+                "adviceId": "c1dde579-7090-44dc-9f52-8c416684275b",
+                "description": "Monitor vibration trends during warm-up to validate that thermal growth behavior remains consistent over time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "libraryFailureModeId": "a36c119b-8a3f-42f6-bf0f-e2ae21065e9e",
+        "name": "Bearing Overheating and Premature Failure",
+        "description": "Motor bearings experience excessive temperature and wear, leading to increased vibration, noise, and eventual seizure or catastrophic failure.",
+        "extended": "{\"ProblemCode\": \"BRD\", \"SubSystem\": \"Motor Bearings\", \"ProcessFunction\": \"Support and locate the motor shaft while allowing low-friction rotation and maintaining alignment under mechanical and thermal loads.\", \"Impact\": \"Elevated bearing temperature leading to lubricant breakdown, increased friction, vibration, and noise; progression to seizure of the bearing, shaft damage, and unplanned motor trip or catastrophic failure of the drive system.\", \"Priority\": 1, \"Severity\": 9, \"Detection\": 6, \"Likelihood\": 6, \"RPN\": 324, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Drive End Bearing Temperature\", \"contribution\": \"85\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Non Drive End Bearing Temperature\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Frame Vibration RMS\", \"contribution\": \"65\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Winding Temperature\", \"contribution\": \"40\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"a36c119b-8a3f-42f6-bf0f-e2ae21065e9e\"}",
+        "expression": "((\"Drive End Bearing Temperature\".>Hi) * 85+(\"Non Drive End Bearing Temperature\".>Hi) * 70+(\"Motor Frame Vibration RMS\".>Hi) * 65+(\"Motor Winding Temperature\".>Hi) * 40)",
+        "core_sensors": [
+          "Drive End Bearing Temperature",
+          "Non Drive End Bearing Temperature",
+          "Motor Frame Vibration RMS",
+          "Motor Winding Temperature"
+        ],
+        "extra_sensors": [
+          "Motor Current",
+          "Motor Shaft Speed",
+          "Ambient Temperature",
+          "Cooling Air Flow",
+          "Motor Frame Temperature",
+          "Lubricant Temperature",
+          "Lubricant Pressure",
+          "Lubricant Flow Rate",
+          "Shaft Axial Vibration",
+          "Shaft Radial Vibration",
+          "Motor Terminal Voltage",
+          "Start Frequency Counter",
+          "Load Torque Estimate"
+        ],
+        "causes": [
+          {
+            "causeId": "e0099e99-688f-4193-8bf3-0cdcbcd8f687",
+            "name": "Insufficient or Degraded Lubrication",
+            "description": "Are bearing temperatures trending above normal or showing sudden spikes?|Is there evidence of dry or discolored grease/oil at bearing housings?|Has the lubrication interval or quantity deviated from OEM recommendations?|Are there signs of grease channeling or hardened deposits in the bearing cavity?",
+            "advice": [
+              {
+                "adviceId": "7a667e77-1472-456a-8087-f7f4625d46eb",
+                "description": "Verify lubricant type, quantity, and relubrication interval against OEM specifications and adjust PM tasks accordingly."
+              },
+              {
+                "adviceId": "479b1cc4-969b-406e-a0c8-1865fbf80c78",
+                "description": "Use ultrasonic or vibration-based lubrication tools to optimize grease application and avoid over- or under-lubrication."
+              },
+              {
+                "adviceId": "e53ad4c4-d119-46f1-816f-63a4f2ce267f",
+                "description": "Sample bearing lubricant periodically for contamination and oxidation; replace lubricant if tests indicate degradation."
+              },
+              {
+                "adviceId": "c936ee71-04f9-410d-b431-bf8f70f545f4",
+                "description": "Inspect bearing housings and seals for leaks or damage that could allow lubricant loss or contamination."
+              }
+            ]
+          },
+          {
+            "causeId": "a35eff9b-aae4-4285-b744-5d1d12dd4d80",
+            "name": "Contaminant Ingress into Bearings",
+            "description": "Is the motor operating in a dusty, wet, or chemically aggressive environment?|Are bearing seals damaged, missing, or improperly installed?|Is there evidence of water, dust, or metal particles in drained lubricant or grease purged from bearings?|Have there been washdowns or steam cleaning near the motor without adequate protection?",
+            "advice": [
+              {
+                "adviceId": "1810755b-3e59-4c7a-b855-a97fd2b1fa82",
+                "description": "Inspect and replace worn or damaged bearing seals; consider upgrading to more robust seal designs for harsh environments."
+              },
+              {
+                "adviceId": "9b041711-26b2-4338-8c69-0e951cecbb8d",
+                "description": "Install protective guards or covers to shield bearings from direct exposure to washdown or process splashes."
+              },
+              {
+                "adviceId": "7b647aca-90d1-4621-802f-e534f29a492b",
+                "description": "Improve environmental controls (e.g., reduce dust, manage leaks) around the motor to limit contamination sources."
+              },
+              {
+                "adviceId": "e400eb9c-76fb-4aa9-881f-2c94862b3321",
+                "description": "Include lubricant contamination checks (moisture, particles) in routine oil/grease analysis for critical motors."
+              }
+            ]
+          },
+          {
+            "causeId": "7205ba6d-192e-49b0-90c7-92c59d5a949e",
+            "name": "Excessive Radial or Axial Load on Bearings",
+            "description": "Do vibration readings show high levels of bearing defect frequencies or misalignment-related components?|Is the driven equipment imposing high belt tension, overhung loads, or axial thrust beyond motor bearing design?|Are there signs of uneven wear on bearing races or fluting patterns from overloading?|Has the driven machine been modified (e.g., larger pulley, different coupling) without reassessing bearing load limits?",
+            "advice": [
+              {
+                "adviceId": "3d671153-6f9c-4f38-9e48-471cb75cdda1",
+                "description": "Verify that belt tension, pulley size, and overhung loads are within motor bearing design limits; adjust or redesign drive if necessary."
+              },
+              {
+                "adviceId": "3668cffb-7ad5-4ffa-8336-43e8a496cdac",
+                "description": "Check shaft alignment and coupling installation to minimize axial and radial forces transmitted to motor bearings."
+              },
+              {
+                "adviceId": "dfbc881a-6261-431a-9bc2-264c5ea1754c",
+                "description": "Use vibration analysis to identify and trend bearing load-related issues and schedule bearing replacement before failure."
+              },
+              {
+                "adviceId": "348824a1-0378-48bc-9bd2-bf5f7aaa4af2",
+                "description": "Consult OEM data to confirm bearing load capacity and consider upgrading bearings or motor size for persistent overload conditions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "libraryFailureModeId": "26ab89e7-0d53-4a12-9fb3-5adeb93b13ef",
+        "name": "Motor Fails to Start or Trips on Overload",
+        "description": "Motor does not reach operating speed or trips protective devices during start, causing process interruption and potential equipment damage.",
+        "extended": "{\"ProblemCode\": \"LOO\", \"SubSystem\": \"Motor electrical drive system\", \"ProcessFunction\": \"Converts electrical power into mechanical torque to drive connected load under normal voltage, current, and thermal conditions.\", \"Impact\": \"Motor cannot start or trips shortly after start, causing loss of driven equipment output, potential process shutdown, nuisance trips, and possible thermal or winding damage if repeatedly restarted.\", \"Priority\": 5, \"Severity\": 8, \"Detection\": 6, \"Likelihood\": 5, \"RPN\": 240, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Motor Line Current\", \"contribution\": \"80\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Line Voltage\", \"contribution\": \"60\", \"condition\": \"<Lo\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Winding Temperature\", \"contribution\": \"55\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Protection Relay Status\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"26ab89e7-0d53-4a12-9fb3-5adeb93b13ef\"}",
+        "expression": "((\"Motor Line Current\".>Hi) * 80+(\"Motor Line Voltage\".<Lo) * 60+(\"Motor Winding Temperature\".>Hi) * 55+(\"Motor Protection Relay Status\".>Hi) * 70)",
+        "core_sensors": [
+          "Motor Line Current",
+          "Motor Line Voltage",
+          "Motor Winding Temperature",
+          "Motor Protection Relay Status"
+        ],
+        "extra_sensors": [
+          "Motor Speed",
+          "Motor Torque",
+          "Starter Contactor Status",
+          "Supply Frequency",
+          "Phase Imbalance",
+          "Ambient Temperature",
+          "Load Shaft Torque",
+          "Load Equipment Status",
+          "Vibration Overall RMS",
+          "Motor Start Command Signal"
+        ],
+        "causes": [
+          {
+            "causeId": "147f72ab-68db-4892-b5ee-7572332c2c1e",
+            "name": "Excessive Mechanical Load or Locked Rotor",
+            "description": "Does the driven equipment rotate freely when turned by hand or with a barring device?|Is the motor current during start significantly above nameplate locked-rotor current and sustained longer than expected?|Are there mechanical jams, product buildup, or seized components in the driven machine?|Has there been any recent process upset that could have solidified or blocked the load (e.g., polymerization, slurry settling)?",
+            "advice": [
+              {
+                "adviceId": "552a4516-d0e5-449a-95e9-fa2333c9ca99",
+                "description": "Isolate and inspect the driven equipment for mechanical blockage; clear product buildup or repair seized components before restarting."
+              },
+              {
+                "adviceId": "cfc641a6-a319-4438-b0d6-0e9f4de9cb5f",
+                "description": "Measure starting current and time; adjust starting method (soft starter, reduced-voltage start) if within motor capability but stressing protection."
+              },
+              {
+                "adviceId": "0b09c79d-6b50-41da-ad06-b7058e2fdf84",
+                "description": "Verify that the motor is correctly sized for the starting torque requirements of the driven equipment; consider higher-torque motor if needed."
+              },
+              {
+                "adviceId": "eaece64c-5c29-456a-bf17-a871085ebca1",
+                "description": "Implement procedures to ensure the load is free (e.g., pre-rotation, purge) before attempting motor start after long shutdowns or process upsets."
+              }
+            ]
+          },
+          {
+            "causeId": "a46880ee-cb00-417e-8a13-b17da340bb39",
+            "name": "Supply Voltage Deficiency or Imbalance",
+            "description": "Is the line voltage at the motor terminals within ±10% of nameplate during start and run?|Is there significant phase voltage imbalance (>2–3%) measured at the terminals?|Do protection relays record undervoltage or phase imbalance trips?|Are upstream transformers, contactors, or cables undersized or showing signs of overheating?",
+            "advice": [
+              {
+                "adviceId": "8e749927-ebf1-47c2-b102-0742565e582d",
+                "description": "Measure phase voltages at the motor terminals during start and steady-state; correct any imbalance or undervoltage by addressing upstream issues."
+              },
+              {
+                "adviceId": "6098125c-04da-4154-b768-3ce84eab8467",
+                "description": "Inspect and tighten all power connections from MCC to motor to reduce voltage drop and prevent loose-contact heating."
+              },
+              {
+                "adviceId": "1f42995f-c8e4-4aaa-a360-ba2628b2d00d",
+                "description": "Review cable sizing and length; replace undersized cables or reroute to minimize excessive voltage drop."
+              },
+              {
+                "adviceId": "e5a3895b-010b-4e54-a212-c6749555432a",
+                "description": "Coordinate with electrical engineering to adjust transformer taps or feeder configuration to maintain proper voltage at the motor."
+              }
+            ]
+          },
+          {
+            "causeId": "c03c9146-e0a3-4bc2-826e-200b5c06f60e",
+            "name": "Stator Winding Short or Ground Fault",
+            "description": "Do insulation resistance tests show low values compared to historical data or OEM recommendations?|Has the motor recently tripped on ground fault or differential protection?|Is there visible damage, burn marks, or odor from the stator windings or terminal box?|Did the failure occur suddenly after a known electrical disturbance (e.g., short circuit, lightning)?",
+            "advice": [
+              {
+                "adviceId": "1f834746-0a71-4b3f-8344-ef49e527b185",
+                "description": "Perform offline insulation resistance, polarization index, and surge tests to confirm winding condition before attempting restart."
+              },
+              {
+                "adviceId": "361c4934-4931-4886-9dd0-c13cd9494adf",
+                "description": "Inspect terminal box and internal connections for damaged insulation, loose conductors, or signs of arcing; repair or replace as needed."
+              },
+              {
+                "adviceId": "b97c63f2-c7c5-4699-9977-c44b1d7ed84a",
+                "description": "If winding damage is confirmed, send motor to a qualified repair shop for rewind or replacement according to criticality and cost."
+              },
+              {
+                "adviceId": "2529dd63-e283-4b10-99bf-21edf8dc0767",
+                "description": "Review protection settings to ensure timely trip on faults and prevent extensive winding damage in future events."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "libraryFailureModeId": "61372f7d-16bf-4abd-944b-27d52316aab9",
+        "name": "Excessive Motor Vibration",
+        "description": "Motor exhibits vibration levels above acceptable limits, leading to noise, reduced bearing life, and potential structural damage.",
+        "extended": "{\"ProblemCode\": \"VIB\", \"SubSystem\": \"Rotating assembly\", \"ProcessFunction\": \"Converts electrical power into mechanical rotational power with stable, low-vibration operation.\", \"Impact\": \"Increased dynamic loads on bearings and shaft, accelerated wear, potential loosening of mounts and couplings, risk of fatigue damage and eventual motor or driven-equipment failure, elevated noise and possible safety concerns.\", \"Priority\": 6, \"Severity\": 8, \"Detection\": 4, \"Likelihood\": 6, \"RPN\": 192, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Motor Vibration Overall RMS\", \"contribution\": \"80\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Vibration Axial\", \"contribution\": \"70\", \"condition\": \">Hi\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Vibration Radial DE\", \"contribution\": \"65\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Motor Vibration Radial NDE\", \"contribution\": \"65\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"61372f7d-16bf-4abd-944b-27d52316aab9\"}",
+        "expression": "((\"Motor Vibration Overall RMS\".>Hi) * 80+(\"Motor Vibration Axial\".>Hi) * 70+(\"Motor Vibration Radial DE\".>Hi) * 65+(\"Motor Vibration Radial NDE\".>Hi) * 65)",
+        "core_sensors": [
+          "Motor Vibration Overall RMS",
+          "Motor Vibration Axial",
+          "Motor Vibration Radial DE",
+          "Motor Vibration Radial NDE"
+        ],
+        "extra_sensors": [
+          "Motor Current",
+          "Motor Active Power",
+          "Motor Speed",
+          "Bearing Temperature DE",
+          "Bearing Temperature NDE",
+          "Motor Frame Temperature",
+          "Shaft Torque",
+          "Coupling Vibration",
+          "Foundation Vibration",
+          "Ambient Temperature",
+          "Load Demand",
+          "Shaft Alignment Offset",
+          "Motor Terminal Voltage"
+        ],
+        "causes": [
+          {
+            "causeId": "b5a29e6e-1518-4642-8e21-8e9952748a4d",
+            "name": "Rotor Imbalance",
+            "description": "Do vibration spectra show dominant 1× running speed with phase consistency across bearings?|Has the rotor or coupling been modified, repaired, or had parts replaced without rebalancing?|Is there uneven buildup of dirt or product on the rotor or fan blades?|Are there signs of missing balance weights or damaged fan blades?",
+            "advice": [
+              {
+                "adviceId": "37053e1d-f455-4429-b902-195595479b92",
+                "description": "Conduct vibration analysis to confirm imbalance and perform dynamic balancing of the rotor and attached components."
+              },
+              {
+                "adviceId": "77c435d2-42b3-480f-890a-60217f3477bc",
+                "description": "Inspect and clean motor fan, rotor surfaces, and coupling to remove any uneven deposits contributing to imbalance."
+              },
+              {
+                "adviceId": "b4a04b08-591d-46ed-a7e3-0a6ad2680aef",
+                "description": "Check for missing or loose balance weights and reinstall or secure them per OEM specifications."
+              },
+              {
+                "adviceId": "433dcbc3-32bb-4c62-948f-fa90d1199924",
+                "description": "Include balance verification after any rotor-related repair or component replacement in maintenance procedures."
+              }
+            ]
+          },
+          {
+            "causeId": "b3775340-b9c5-49e1-a9dd-9341348c15e3",
+            "name": "Structural Looseness or Soft Foot",
+            "description": "Are vibration readings higher in the vertical direction and do they change significantly when foundation bolts are tightened or loosened?|Is there visible movement of the motor base or foundation during operation?|Do motor feet show rocking or gap when checked with feeler gauges?|Are grout or foundation components cracked or deteriorated?",
+            "advice": [
+              {
+                "adviceId": "11fa2202-1588-44ee-aeb2-2dc6effde5ca",
+                "description": "Check and correct soft foot by measuring foot lift-off and adjusting shims under each motor foot until uniform contact is achieved."
+              },
+              {
+                "adviceId": "4ecfedf7-c026-438d-8761-cc9023c62bd9",
+                "description": "Tighten foundation and mounting bolts to specified torque and replace any damaged hardware."
+              },
+              {
+                "adviceId": "932da55f-b91d-4d73-9f44-e1e2d911d6ea",
+                "description": "Repair or regrout the baseplate and foundation to restore structural rigidity and eliminate looseness."
+              },
+              {
+                "adviceId": "3f22a241-5b94-41e7-863a-94743905533d",
+                "description": "Re-measure vibration after corrective actions and document baseline levels for future comparison."
+              }
+            ]
+          },
+          {
+            "causeId": "6089ff32-3aab-4e51-a24c-687fbf9b3d5b",
+            "name": "Electrical Magnetic Imbalance (Unequal Air Gap)",
+            "description": "Does vibration increase under load compared to no-load conditions?|Are there indications of rotor not centered in the stator (uneven air gap) when checked with feeler gauges or specialized tools?|Has the motor experienced bearing failure or mechanical impact that could have bent the shaft or shifted the rotor?|Are there localized hot spots or noise indicating magnetic pull?",
+            "advice": [
+              {
+                "adviceId": "ebcf4329-d2d4-45f9-b1f5-23000e3a063d",
+                "description": "Inspect bearings and shaft for wear or bending; replace bearings and straighten or replace shaft if out of tolerance."
+              },
+              {
+                "adviceId": "9b6a8dc6-a8f6-44e4-b924-2d3eec4339e1",
+                "description": "Check rotor position relative to stator and correct any misalignment or air gap irregularity during overhaul."
+              },
+              {
+                "adviceId": "da187a83-e9a0-4ee7-8e18-94ff039f7840",
+                "description": "Perform runout measurements on shaft and coupling to ensure concentricity and straightness."
+              },
+              {
+                "adviceId": "04c11ce5-3313-4627-951c-be1e3b752462",
+                "description": "If severe magnetic imbalance is detected, send motor to a repair facility for detailed inspection and reassembly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "libraryFailureModeId": "945a52e8-0123-4fd1-82d8-4defacf4a6c9",
+        "name": "Terminal Box and Connection Overheating",
+        "description": "Electrical connections in the motor terminal box overheat, causing insulation damage, increased resistance, and potential fire or motor failure.",
+        "extended": "{\"ProblemCode\": \"ELE\", \"SubSystem\": \"Terminal box and power connections\", \"ProcessFunction\": \"Provides safe electrical connection between supply cables and motor windings, distributing power with minimal resistance and heat generation.\", \"Impact\": \"Local overheating of terminals and cables, insulation damage, risk of phase-to-phase or phase-to-ground faults, potential motor trip, fire hazard, and unplanned downtime.\", \"Priority\": 3, \"Severity\": 9, \"Detection\": 7, \"Likelihood\": 4, \"RPN\": 252, \"contributionInfo\": {\"threshold\": 50, \"MADInterval\": 0, \"factors\": [{\"sensorName\": \"Terminal Box Temperature\", \"contribution\": \"80\", \"condition\": \">Hi\", \"order\": 0, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Phase L1 Current\", \"contribution\": \"60\", \"condition\": \">Hi\", \"order\": 1, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Phase L2 Current\", \"contribution\": \"60\", \"condition\": \">Hi\", \"order\": 2, \"sensorRowId\": 0, \"referencedSensorRoles\": []}, {\"sensorName\": \"Phase L3 Current\", \"contribution\": \"60\", \"condition\": \">Hi\", \"order\": 3, \"sensorRowId\": 0, \"referencedSensorRoles\": []}]}, \"libraryFailureModeId\": \"945a52e8-0123-4fd1-82d8-4defacf4a6c9\"}",
+        "expression": "((\"Terminal Box Temperature\".>Hi) * 80+(\"Phase L1 Current\".>Hi) * 60+(\"Phase L2 Current\".>Hi) * 60+(\"Phase L3 Current\".>Hi) * 60)",
+        "core_sensors": [
+          "Terminal Box Temperature",
+          "Phase L1 Current",
+          "Phase L2 Current",
+          "Phase L3 Current"
+        ],
+        "extra_sensors": [
+          "Motor Frame Temperature",
+          "Ambient Temperature",
+          "Motor Winding Temperature",
+          "Motor Vibration Overall",
+          "Supply Voltage L1 - L2",
+          "Supply Voltage L2 - L3",
+          "Supply Voltage L3 - L1",
+          "Motor Power Factor",
+          "Motor Active Power",
+          "Motor Speed",
+          "Cable Entry Temperature",
+          "Terminal Box Humidity"
+        ],
+        "causes": [
+          {
+            "causeId": "9172dc33-0a81-4d89-8e52-5c0a9446e6f7",
+            "name": "Loose or Poorly Crimped Power Connections",
+            "description": "Are there signs of discoloration, melting, or odor around terminals and lugs?|Do infrared thermography scans show hotspots at specific terminals compared to others under load?|Have connections been recently modified or re-terminated without torque verification?|Is there evidence of strand breakage or poor contact surface at lugs?",
+            "advice": [
+              {
+                "adviceId": "04111846-e694-43f1-bca9-98a27296c82f",
+                "description": "Perform infrared thermography on terminal boxes during normal operation and identify any hotspots for corrective action."
+              },
+              {
+                "adviceId": "00f02f2e-1b5f-464f-b3a5-f24fb7eac4d9",
+                "description": "De-energize and retorque all terminal connections using calibrated tools to OEM or site standards."
+              },
+              {
+                "adviceId": "a8223112-c883-4e11-b0fe-3fd243668c0a",
+                "description": "Replace damaged lugs, terminals, or cables and ensure proper crimping with approved tools and techniques."
+              },
+              {
+                "adviceId": "337804fe-b999-4c8c-9538-c86e21b72613",
+                "description": "Add periodic thermographic inspections of critical motor terminals to the maintenance program."
+              }
+            ]
+          },
+          {
+            "causeId": "5ca655d1-c244-43ec-be57-cff7681f4516",
+            "name": "Incorrect Cable Sizing or Routing",
+            "description": "Is the cable size adequate for the motor full-load current and ambient conditions according to standards?|Are cables tightly bundled or routed through areas with high ambient temperature, reducing current-carrying capacity?|Do cables show signs of insulation cracking or hardening near the terminal box?|Has the motor load increased over time without upgrading feeder cables?",
+            "advice": [
+              {
+                "adviceId": "9adf4e1a-6795-40d7-8ffb-30fe4603b472",
+                "description": "Review cable sizing against motor current, ambient temperature, and installation method; replace undersized cables as needed."
+              },
+              {
+                "adviceId": "1e36c9b7-44ba-4645-9484-03eceb711a73",
+                "description": "Re-route cables to avoid high-temperature zones and allow adequate spacing for heat dissipation."
+              },
+              {
+                "adviceId": "2da889ee-d8a4-4c53-98fc-25a70a38bcd1",
+                "description": "Inspect cable insulation near terminations and replace any sections showing thermal damage."
+              },
+              {
+                "adviceId": "663c8dbe-54bd-4797-8252-0f8b32f1d878",
+                "description": "Update single-line diagrams and asset records to reflect any cable upgrades or rerouting for future reference."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Version": "40.5.0.65527"
+  }
+}

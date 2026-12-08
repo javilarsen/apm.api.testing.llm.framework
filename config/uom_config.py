@@ -1,6 +1,6 @@
 # config/uom_config.py
 
-# Categorías válidas y sus unidades permitidas (incluyendo "" para casos "::%" o "::")
+# All valid UoM categories and their allowed units
 VALID_UOM_BY_CATEGORY: dict[str, set[str]] = {
     "": {"", "%"},
     "TEMPERATURE": {"K", "F", "C", "R"},
@@ -57,7 +57,7 @@ VALID_UOM_BY_CATEGORY: dict[str, set[str]] = {
     },
 }
 
-# Pistas por nombre de variable/sensor -> categorías UoM permitidas
+# Clues per name of variable/sensor -> allowed UoM categories
 VARIABLE_CATEGORY_HINTS: dict[str, set[str]] = {
     "temperature": {"TEMPERATURE"},
     "temp": {"TEMPERATURE"},

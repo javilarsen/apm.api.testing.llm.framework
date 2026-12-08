@@ -4,7 +4,6 @@ from models.uom_validation import ParsedUom, UomValidationResult
 
 
 def parse_uom(uom_value: str | None) -> ParsedUom | None:
-    """Parsea valores tipo 'TEMPERATURE::C', '::%' o '::'."""
     if not isinstance(uom_value, str) or "::" not in uom_value:
         return None
 
@@ -49,7 +48,7 @@ def validate_uom(
             is_valid=False,
             expected_categories=expected_categories,
             allowed_units=allowed_units,
-            reason=f"Invalid UoM format '{raw_uom}' for '{item_name}'. Expected '<CATEGORY>::<UNIT>'.",
+            reason=f"Invalid UoM format '{raw_uom}' for '{item_name}'. Expected '<CATEGORY>::<UNIT>'.",   
         )
 
     if expected_categories and parsed.category not in expected_categories:

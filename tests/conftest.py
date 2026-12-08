@@ -2,7 +2,19 @@ import pytest
 import json
 import csv
 import os
+from pathlib import Path
 from services.asset_template_client import AssetTemplateClient
+from services.template_artifact_service import (
+    build_asset_template_request,
+    save_template_bundle,
+    load_template_bundle,
+)
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+SHARED_TEMPLATE_JSON_PATH = PROJECT_ROOT / "output" / "shared_asset_template.json"
+
+def _parse_raw_result(raw_result):
+    return json.loads(raw_result) if isinstance(raw_result, str) else raw_result
 
 @pytest.fixture(scope="session")
 def asset_client() -> AssetTemplateClient:
@@ -10,17 +22,49 @@ def asset_client() -> AssetTemplateClient:
     try:
         client.check_health()
     except Exception as e:
-        raise pytest.UsageError("API not available")
+        raise pytest.UsageError(f"API not available: {e}")
     return client
+
+@pytest.fixture(scope="session")
+def global_template_config():
+    config = {
+        "equipment_name": "Motor",
+        "inclusions": {
+            "sections": ["kpi", "sensors", "Display Graphs", "failureModes", "offlineCondition"],
+            "kpi_names": ["BearingTempMargin"],
+            "sensor_names": ["Bearing Temperature", "Bearing Vibration"],
+            "failure_modes": ["Bearing Overheating", "Excessive Bearing Vibration"],
+            "display_graphs_caracteristics": [],
+            "offline_condition_details": [],
+        },
+        "exclusions": {
+            "kpi_names": ["BearingTempUtilization"],
+            "sensor_names": ["Flow"],
+            "failure_modes": ["Insufficient Pump Discharge Pressure"],
+        },
+    }
+
+    for key in ("kpi_names", "sensor_names", "failure_modes", "sections"):
+        inc = set(config["inclusions"].get(key, []))
+        exc = set(config["exclusions"].get(key, []))
+        overlap = inc & exc
+        assert not overlap, f"Conflicto en '{key}': aparecen en inclusiones y exclusiones: {overlap}"
+
+    return config
+
+@pytest.fixture(scope="session")
+def shared_asset_template(asset_client, global_template_config):
+    request_data, metadata = build_asset_template_request(global_template_config)
+    raw_result = _parse_raw_result(asset_client.generate_asset_template(request_data))
+
+    save_template_bundle(SHARED_TEMPLATE_JSON_PATH, metadata, raw_result)
+    return load_template_bundle(SHARED_TEMPLATE_JSON_PATH)
 
 # Structure in memory to store test results
 test_results = {}
 
 @pytest.hookimpl(hookwrapper=True)
 def pytest_runtest_makereport(item, call):
-    """
-    Catch the result, duration time and the failure reason of each test.
-    """
     outcome = yield
     report = outcome.get_result()
 
@@ -56,6 +100,9 @@ def pytest_sessionfinish(session, exitstatus):
     """
     Generate CSV and JSON files with the new columns at the end of the session.
     """
+
+    if SHARED_TEMPLATE_JSON_PATH.exists():
+        print(f"\n[Shared Asset Template] Saved at: {SHARED_TEMPLATE_JSON_PATH.resolve()}")
     results_list = list(test_results.values())
 
     json_filepath = os.path.join(session.config.rootdir, "test_document.json")
