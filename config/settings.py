@@ -13,6 +13,8 @@ class Settings(BaseModel):
         r"C:\Users\E2827625\Innovation_project\APM.DataScience.InnovationProjects\Sabbir\AVA\mcp-servers\asset-template-output\output",
     )
 
+    MCP_LOGS_ROOT: str = r"C:\Users\E2827625\git\APM.DataScience.InnovationProjects\Sabbir\AVA\mcp-servers\asset-template-mcp\logs"
+    
     @property
     def HEALTH_URL(self) -> str:
         return f"{self.API_BASE_URL}/api/v1/health"
