@@ -5,9 +5,10 @@ from pathlib import Path
 import pytest
 
 # Carpeta raíz donde se guardan las subcarpetas con archivos .mtf
-MTF_OUTPUT_DIR = Path(
-    r"C:\Users\E2827625\Innovation_project\APM.DataScience.InnovationProjects\Sabbir\AVA\mcp-servers\asset-template-output\output"
+DEFAULT_MTF_OUTPUT_DIR = Path(
+    r"C:\Users\E2827625\git\APM.DataScience.InnovationProjects\Sabbir\AVA\mcp-servers\asset-template-mcp\Output"
 )
+MTF_OUTPUT_DIR = Path(os.getenv("MTF_OUTPUT_DIR") or DEFAULT_MTF_OUTPUT_DIR)
 
 
 def obtener_ultimo_mtf(carpeta: Path) -> Path:

@@ -3,102 +3,102 @@
         "test_name": "test_result_contains_all_template_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.004560499999570311
+        "duration_seconds": 0.004117299991776235
     },
     {
         "test_name": "test_result_contains_expected_kpi_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0003431000022828812
+        "duration_seconds": 0.0006396000098902732
     },
     {
         "test_name": "test_result_contains_especific_kpi",
         "status": "FAILED",
-        "failure_reason": "tests\\test_deterministic.py:38: in test_result_contains_especific_kpi | assert kpi in generated_kpis, f\"The KPI: '{kpi}' is not found in the template.\" | E   AssertionError: The KPI: 'BearingTempMargin' is not found in the template. | E   assert 'BearingTempMargin' in ['Flow Percent Rated', 'Pressure Rise Percent Design', 'Discharge Flow 24 Hour Average', 'Discharge Temperature 24 Hour Average', 'Motor Power 24 Hour Average', 'Bearing Vibration DE 24 Hour Average', ...]",
-        "duration_seconds": 0.0005655000004480826
+        "failure_reason": "tests\\test_deterministic.py:38: in test_result_contains_especific_kpi | assert kpi in generated_kpis, f\"The KPI: '{kpi}' is not found in the template.\" | E   AssertionError: The KPI: 'BearingTempMargin' is not found in the template. | E   assert 'BearingTempMargin' in ['Flow Percent of Rated', 'Motor Load Percent', 'Speed Percent of Rated', 'Differential Pressure Deviation Percent', 'Vibration Percent of Limit', 'Bearing Temperature Margin', 'Average Electrical Power 24 Hour', 'Average Pump Temperature Rise 24 Hour', 'Oil Pressure Percent of Minimum']",
+        "duration_seconds": 0.0006143000064184889
     },
     {
         "test_name": "test_result_no_contains_especific_kpi",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0005653000007441733
+        "duration_seconds": 0.00037510000402107835
     },
     {
         "test_name": "test_result_contains_expected_sensor_variable_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0004417000000103144
+        "duration_seconds": 0.00035659997956827283
     },
     {
         "test_name": "test_result_contains_especific_sensor_variables",
         "status": "FAILED",
-        "failure_reason": "tests\\test_deterministic.py:71: in test_result_contains_especific_sensor_variables | assert sensor_name in generated_sensors, ( | E   AssertionError: The sensor variable: 'Bearing Temperature' is not found in the template. Generated sensors: ['Suction Pressure', 'Discharge Pressure', 'Suction Temperature', 'Discharge Temperature', 'Discharge Flow', 'Motor Speed', 'Motor Electrical Power', 'Pump Bearing Vibration DE', 'Pump Bearing Vibration NDE', 'Pump Bearing Temperature DE', 'Pump Bearing Temperature NDE', 'Motor Winding Temperature', 'Mechanical Seal Leakage Rate', 'Lubrication Oil Pressure', 'Lubrication Oil Temperature', 'Lubrication Oil Level', 'Oil Filter Differential Pressure', 'Cooling Water Inlet Temperature', 'Cooling Water Outlet Temperature', 'Pump Axial Vibration', 'Pressure Rise', 'Process Temperature Rise'] | E   assert 'Bearing Temperature' in ['Suction Pressure', 'Discharge Pressure', 'Suction Temperature', 'Discharge Temperature', 'Discharge Flow', 'Motor Speed', ...]",
-        "duration_seconds": 0.0010274000014760531
+        "failure_reason": "tests\\test_deterministic.py:71: in test_result_contains_especific_sensor_variables | assert sensor_name in generated_sensors, ( | E   AssertionError: The sensor variable: 'Bearing Temperature' is not found in the template. Generated sensors: ['Suction Pressure', 'Discharge Pressure', 'Pump Differential Pressure', 'Suction Temperature', 'Discharge Temperature', 'Pump Temperature Rise', 'Discharge Flow', 'Pump Casing Vibration DE', 'Pump Casing Vibration NDE', 'Pump Bearing Temperature DE', 'Pump Bearing Temperature NDE', 'Motor Bearing Temperature DE', 'Motor Bearing Temperature NDE', 'Motor Winding Temperature', 'Motor Speed', 'Motor Electrical Power', 'Motor Current', 'Motor Voltage', 'Motor Frequency', 'Motor Casing Vibration DE', 'Motor Casing Vibration NDE', 'Seal Leakage Rate', 'Seal Flush Pressure', 'Lubricating Oil Pressure', 'Lubricating Oil Temperature', 'Lubricating Oil Level', 'Oil Filter Differential Pressure', 'Cooling Water Inlet Temperature', 'Cooling Water Outlet Temperature'] | E   assert 'Bearing Temperature' in ['Suction Pressure', 'Discharge Pressure', 'Pump Differential Pressure', 'Suction Temperature', 'Discharge Temperature', 'Pump Temperature Rise', 'Discharge Flow', 'Pump Casing Vibration DE', 'Pump Casing Vibration NDE', 'Pump Bearing Temperature DE', 'Pump Bearing Temperature NDE', 'Motor Bearing Temperature DE', 'Motor Bearing Temperature NDE', 'Motor Winding Temperature', 'Motor Speed', 'Motor Electrical Power', 'Motor Current', 'Motor Voltage', 'Motor Frequency', 'Motor Casing Vibration DE', 'Motor Casing Vibration NDE', 'Seal Leakage Rate', 'Seal Flush Pressure', 'Lubricating Oil Pressure', 'Lubricating Oil Temperature', 'Lubricating Oil Level', 'Oil Filter Differential Pressure', 'Cooling Water Inlet Temperature', 'Cooling Water Outlet Temperature']",
+        "duration_seconds": 0.0004922999796690419
     },
     {
         "test_name": "test_result_no_contains_especific_sensor_variables",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0009383999986312119
+        "duration_seconds": 0.00039260000630747527
     },
     {
         "test_name": "test_all_returned_uoms_are_valid",
         "status": "FAILED",
-        "failure_reason": "tests\\test_deterministic.py:99: in test_all_returned_uoms_are_valid | assert not validation_errors, ( | E   AssertionError: Found invalid UoMs in response: | E     sensorVariables[Suction Pressure]: Unexpected UoM category 'Pressure' for 'Suction Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Discharge Pressure]: Unexpected UoM category 'Pressure' for 'Discharge Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Suction Temperature]: Unexpected UoM category 'Temperature' for 'Suction Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Discharge Temperature]: Unexpected UoM category 'Temperature' for 'Discharge Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Discharge Flow]: Unexpected UoM category 'Volume-Flow' for 'Discharge Flow'. Expected one of ['VOLUME-FLOW']. | E     sensorVariables[Motor Speed]: Unexpected UoM category 'Frequency' for 'Motor Speed'. Expected one of ['FREQUENCY', 'VELOCITY']. | E     sensorVariables[Motor Electrical Power]: Unexpected UoM category 'Elec-Power' for 'Motor Electrical Power'. Expected one of ['POWER']. | E     sensorVariables[Pump Bearing Vibration DE]: Unexpected UoM category 'Velocity' for 'Pump Bearing Vibration DE'. Expected one of ['VELOCITY']. | E     sensorVariables[Pump Bearing Vibration NDE]: Unexpected UoM category 'Velocity' for 'Pump Bearing Vibration NDE'. Expected one of ['VELOCITY']. | E     sensorVariables[Pump Bearing Temperature DE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature DE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Pump Bearing Temperature NDE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature NDE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Motor Winding Temperature]: Unexpected UoM category 'Temperature' for 'Motor Winding Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Mechanical Seal Leakage Rate]: Unknown UoM category 'Volume-Flow' for 'Mechanical Seal Leakage Rate'. | E     sensorVariables[Lubrication Oil Pressure]: Unexpected UoM category 'Pressure' for 'Lubrication Oil Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Lubrication Oil Temperature]: Unexpected UoM category 'Temperature' for 'Lubrication Oil Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Lubrication Oil Level]: Unknown UoM category 'Volume' for 'Lubrication Oil Level'. | E     sensorVariables[Oil Filter Differential Pressure]: Unexpected UoM category 'Pdrop' for 'Oil Filter Differential Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Cooling Water Inlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Inlet Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Cooling Water Outlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Outlet Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Pump Axial Vibration]: Unexpected UoM category 'Velocity' for 'Pump Axial Vibration'. Expected one of ['VELOCITY']. | E     sensorVariables[Pressure Rise]: Unexpected UoM category 'Pdrop' for 'Pressure Rise'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Process Temperature Rise]: Unexpected UoM category 'Delta-T' for 'Process Temperature Rise'. Expected one of ['TEMPERATURE']. | E   assert not [\"sensorVariables[Suction Pressure]: Unexpected UoM category 'Pressure' for 'Suction Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Discharge Pressure]: Unexpected UoM category 'Pressure' for 'Discharge Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Suction Temperature]: Unexpected UoM category 'Temperature' for 'Suction Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Discharge Temperature]: Unexpected UoM category 'Temperature' for 'Discharge Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Discharge Flow]: Unexpected UoM category 'Volume-Flow' for 'Discharge Flow'. Expected one of ['VOLUME-FLOW'].\", \"sensorVariables[Motor Speed]: Unexpected UoM category 'Frequency' for 'Motor Speed'. Expected one of ['FREQUENCY', 'VELOCITY'].\", ...]",
-        "duration_seconds": 0.002345099997910438
+        "failure_reason": "tests\\test_deterministic.py:99: in test_all_returned_uoms_are_valid | assert not validation_errors, ( | E   AssertionError: Found invalid UoMs in response: | E     sensorVariables[Suction Pressure]: Unexpected UoM category 'Pressure' for 'Suction Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Discharge Pressure]: Unexpected UoM category 'Pressure' for 'Discharge Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Pump Differential Pressure]: Unexpected UoM category 'Pdrop' for 'Pump Differential Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Suction Temperature]: Unexpected UoM category 'Temperature' for 'Suction Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Discharge Temperature]: Unexpected UoM category 'Temperature' for 'Discharge Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Pump Temperature Rise]: Unexpected UoM category 'Delta-T' for 'Pump Temperature Rise'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Discharge Flow]: Unexpected UoM category 'Volume-Flow' for 'Discharge Flow'. Expected one of ['VOLUME-FLOW']. | E     sensorVariables[Pump Casing Vibration DE]: Unexpected UoM category 'Velocity' for 'Pump Casing Vibration DE'. Expected one of ['VELOCITY']. | E     sensorVariables[Pump Casing Vibration NDE]: Unexpected UoM category 'Velocity' for 'Pump Casing Vibration NDE'. Expected one of ['VELOCITY']. | E     sensorVariables[Pump Bearing Temperature DE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature DE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Pump Bearing Temperature NDE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature NDE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Motor Bearing Temperature DE]: Unexpected UoM category 'Temperature' for 'Motor Bearing Temperature DE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Motor Bearing Temperature NDE]: Unexpected UoM category 'Temperature' for 'Motor Bearing Temperature NDE'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Motor Winding Temperature]: Unexpected UoM category 'Temperature' for 'Motor Winding Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Motor Speed]: Unexpected UoM category 'Frequency' for 'Motor Speed'. Expected one of ['FREQUENCY', 'VELOCITY']. | E     sensorVariables[Motor Electrical Power]: Unexpected UoM category 'Elec-Power' for 'Motor Electrical Power'. Expected one of ['POWER']. | E     sensorVariables[Motor Current]: Unexpected UoM category 'Current' for 'Motor Current'. Expected one of ['CURRENT']. | E     sensorVariables[Motor Voltage]: Unexpected UoM category 'Voltage' for 'Motor Voltage'. Expected one of ['VOLTAGE']. | E     sensorVariables[Motor Frequency]: Unknown UoM category 'Frequency' for 'Motor Frequency'. | E     sensorVariables[Motor Casing Vibration DE]: Unexpected UoM category 'Velocity' for 'Motor Casing Vibration DE'. Expected one of ['VELOCITY']. | E     sensorVariables[Motor Casing Vibration NDE]: Unexpected UoM category 'Velocity' for 'Motor Casing Vibration NDE'. Expected one of ['VELOCITY']. | E     sensorVariables[Seal Leakage Rate]: Unknown UoM category 'Volume-Flow' for 'Seal Leakage Rate'. | E     sensorVariables[Seal Flush Pressure]: Unexpected UoM category 'Pressure' for 'Seal Flush Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Lubricating Oil Pressure]: Unexpected UoM category 'Pressure' for 'Lubricating Oil Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Lubricating Oil Temperature]: Unexpected UoM category 'Temperature' for 'Lubricating Oil Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Oil Filter Differential Pressure]: Unexpected UoM category 'Pdrop' for 'Oil Filter Differential Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE']. | E     sensorVariables[Cooling Water Inlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Inlet Temperature'. Expected one of ['TEMPERATURE']. | E     sensorVariables[Cooling Water Outlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Outlet Temperature'. Expected one of ['TEMPERATURE']. | E   assert not [\"sensorVariables[Suction Pressure]: Unexpected UoM category 'Pressure' for 'Suction Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Discharge Pressure]: Unexpected UoM category 'Pressure' for 'Discharge Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Pump Differential Pressure]: Unexpected UoM category 'Pdrop' for 'Pump Differential Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Suction Temperature]: Unexpected UoM category 'Temperature' for 'Suction Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Discharge Temperature]: Unexpected UoM category 'Temperature' for 'Discharge Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Pump Temperature Rise]: Unexpected UoM category 'Delta-T' for 'Pump Temperature Rise'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Discharge Flow]: Unexpected UoM category 'Volume-Flow' for 'Discharge Flow'. Expected one of ['VOLUME-FLOW'].\", \"sensorVariables[Pump Casing Vibration DE]: Unexpected UoM category 'Velocity' for 'Pump Casing Vibration DE'. Expected one of ['VELOCITY'].\", \"sensorVariables[Pump Casing Vibration NDE]: Unexpected UoM category 'Velocity' for 'Pump Casing Vibration NDE'. Expected one of ['VELOCITY'].\", \"sensorVariables[Pump Bearing Temperature DE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature DE'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Pump Bearing Temperature NDE]: Unexpected UoM category 'Temperature' for 'Pump Bearing Temperature NDE'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Motor Bearing Temperature DE]: Unexpected UoM category 'Temperature' for 'Motor Bearing Temperature DE'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Motor Bearing Temperature NDE]: Unexpected UoM category 'Temperature' for 'Motor Bearing Temperature NDE'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Motor Winding Temperature]: Unexpected UoM category 'Temperature' for 'Motor Winding Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Motor Speed]: Unexpected UoM category 'Frequency' for 'Motor Speed'. Expected one of ['FREQUENCY', 'VELOCITY'].\", \"sensorVariables[Motor Electrical Power]: Unexpected UoM category 'Elec-Power' for 'Motor Electrical Power'. Expected one of ['POWER'].\", \"sensorVariables[Motor Current]: Unexpected UoM category 'Current' for 'Motor Current'. Expected one of ['CURRENT'].\", \"sensorVariables[Motor Voltage]: Unexpected UoM category 'Voltage' for 'Motor Voltage'. Expected one of ['VOLTAGE'].\", \"sensorVariables[Motor Frequency]: Unknown UoM category 'Frequency' for 'Motor Frequency'.\", \"sensorVariables[Motor Casing Vibration DE]: Unexpected UoM category 'Velocity' for 'Motor Casing Vibration DE'. Expected one of ['VELOCITY'].\", \"sensorVariables[Motor Casing Vibration NDE]: Unexpected UoM category 'Velocity' for 'Motor Casing Vibration NDE'. Expected one of ['VELOCITY'].\", \"sensorVariables[Seal Leakage Rate]: Unknown UoM category 'Volume-Flow' for 'Seal Leakage Rate'.\", \"sensorVariables[Seal Flush Pressure]: Unexpected UoM category 'Pressure' for 'Seal Flush Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Lubricating Oil Pressure]: Unexpected UoM category 'Pressure' for 'Lubricating Oil Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Lubricating Oil Temperature]: Unexpected UoM category 'Temperature' for 'Lubricating Oil Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Oil Filter Differential Pressure]: Unexpected UoM category 'Pdrop' for 'Oil Filter Differential Pressure'. Expected one of ['DESIGN-PRES', 'PDROP', 'PRESSURE'].\", \"sensorVariables[Cooling Water Inlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Inlet Temperature'. Expected one of ['TEMPERATURE'].\", \"sensorVariables[Cooling Water Outlet Temperature]: Unexpected UoM category 'Temperature' for 'Cooling Water Outlet Temperature'. Expected one of ['TEMPERATURE'].\"]",
+        "duration_seconds": 0.0006818000110797584
     },
     {
         "test_name": "test_result_contains_expected_display_graph_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0004892999986623181
+        "duration_seconds": 0.00037760000850539654
     },
     {
         "test_name": "test_result_contains_especific_display_graphs_characteristics",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0020757000038429396
+        "duration_seconds": 0.0003706000279635191
     },
     {
         "test_name": "test_result_contains_expected_failure_modes_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0009943999993993202
+        "duration_seconds": 0.0003476000129012391
     },
     {
         "test_name": "test_result_contains_especific_failure_modes",
         "status": "FAILED",
-        "failure_reason": "tests\\test_deterministic.py:158: in test_result_contains_especific_failure_modes | assert fm_name in generated_failure_modes, ( | E   AssertionError: The failure mode: 'Bearing Overheating' is not found in the template. Generated failure modes: ['Pump Bearing Wear', 'Mechanical Seal Leakage', 'Lubrication System Degradation', 'Motor Winding Insulation Degradation'] | E   assert 'Bearing Overheating' in ['Pump Bearing Wear', 'Mechanical Seal Leakage', 'Lubrication System Degradation', 'Motor Winding Insulation Degradation']",
-        "duration_seconds": 0.0009737000000313856
+        "failure_reason": "tests\\test_deterministic.py:158: in test_result_contains_especific_failure_modes | assert fm_name in generated_failure_modes, ( | E   AssertionError: The failure mode: 'Bearing Overheating' is not found in the template. Generated failure modes: ['Rolling Element Bearing Degradation', 'Pump Cavitation', 'Impeller Wear or Passage Erosion', 'Lubrication System Pressure Loss', 'Motor Electrical Overheating', 'Coupling Misalignment'] | E   assert 'Bearing Overheating' in ['Rolling Element Bearing Degradation', 'Pump Cavitation', 'Impeller Wear or Passage Erosion', 'Lubrication System Pressure Loss', 'Motor Electrical Overheating', 'Coupling Misalignment']",
+        "duration_seconds": 0.0004533000028459355
     },
     {
         "test_name": "test_result_no_contains_especific_failure_modes",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.00043539999933273066
+        "duration_seconds": 0.0003895000118063763
     },
     {
         "test_name": "test_causes_contains_expected_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0006839000016043428
+        "duration_seconds": 0.00034330000926274806
     },
     {
         "test_name": "test_advice_contains_expected_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0006341000025713583
+        "duration_seconds": 0.00034199998481199145
     },
     {
         "test_name": "test_result_contains_expected_offline_condition_fields",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0008524000004399568
+        "duration_seconds": 0.0003437999985180795
     },
     {
         "test_name": "test_result_contains_especific_offline_condition",
         "status": "PASSED",
         "failure_reason": "",
-        "duration_seconds": 0.0005035999984102091
+        "duration_seconds": 0.0003767000016523525
     }
 ]
